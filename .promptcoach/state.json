@@ -1,0 +1,36 @@
+{
+  "spec0": {
+    "free": "",
+    "role": "",
+    "goal": "",
+    "audience": "",
+    "content": "",
+    "layout": "",
+    "interaction": "",
+    "constraints": "",
+    "acceptance": ""
+  },
+  "scaffoldChoice": "partial",
+  "acceptance": [
+    {
+      "text": "當我開啟網頁，應該看到小鎮、電玩店招牌和主角",
+      "result": ""
+    },
+    {
+      "text": "當我按住 ↑，應該看到主角往前走、手腳擺動，撞到房子會停住",
+      "result": ""
+    },
+    {
+      "text": "當我走到電玩店門口按 E，應該看到門轉開、主角走進去，接著出現 p5.js 遊戲",
+      "result": ""
+    },
+    {
+      "text": "當我在遊戲裡答完題、走到出口，應該看到回到小鎮、主角從門裡跑出來，上方顯示得分",
+      "result": ""
+    },
+    {
+      "text": "當我用 F12 切換成手機模式，應該看到方向按鈕和 E 按鈕可以用",
+      "result": ""
+    }
+  ]
+}
